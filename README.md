@@ -1,13 +1,32 @@
-# 👋 Hi, I'm Precious Batta.
+# Hi, I'm Precious Batta.
 
-Welcome to my portfolio! I am a passionate mobile application developer with experience in cross-platform mobile application development using Flutter. I love building projects that solve real-world problems. Check out some of my works in the pinned section.
+I'm a Software Development Engineer in Test focused on building reliable, maintainable test automation. I design frameworks that catch defects early, run consistently in CI, and give engineering teams fast, trustworthy feedback on every release.
 
-## 🛠️ Skills
-- **Languages:** Dart, Python.
-- **Frameworks/Libraries:** Flutter.
-- **Tools:** Git, etc.
+## What I Build
 
---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+- **API test suites** in REST Assured covering contracts, edge cases, and failure paths
+- **Web UI automation** with Selenium, built on clean page objects and resilient locators
+- **Mobile automation** with Appium 
+- **CI pipelines** on Azure DevOps that run on every build and report results clearly
 
-Thank you for visiting my portfolio! Feel free to explore my repositories and reach out if you'd like to collaborate on a project.
+## Skills
 
+- **API Testing:** REST Assured
+- **Web Automation:** Selenium, pytest
+- **Mobile Automation:** Appium
+- **CI/CD:** Azure DevOps
+- **Version Control:** Git
+- **Languages:** Python,
+- **Practices:** Regression testing, risk-based testing, flaky test diagnosis, bug triage
+
+## Industries
+
+Banking and financial services
+
+## My Work
+
+The pinned repositories show how I structure frameworks, write tests, and handle reporting. Each README explains the approach, how to run it, and what it covers.
+
+---
+
+Interested in working together? Reach out at **precious.batta@outlook.com**
