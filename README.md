@@ -1,32 +1,48 @@
-# Hi, I'm Precious Batta.
+<h1 align="center">Precious Batta</h1>
 
-I'm a Software Development Engineer in Test focused on building reliable, maintainable test automation. I design frameworks that catch defects early, run consistently in CI, and give engineering teams fast, trustworthy feedback on every release.
-
-## What I Build
-
-- **API test suites** in REST Assured covering contracts, edge cases, and failure paths
-- **Web UI automation** with Selenium, built on clean page objects and resilient locators
-- **Mobile automation** with Appium 
-- **CI pipelines** on Azure DevOps that run on every build and report results clearly
-
-## Skills
-
-- **API Testing:** REST Assured
-- **Web Automation:** Selenium, pytest
-- **Mobile Automation:** Appium
-- **CI/CD:** Azure DevOps
-- **Version Control:** Git
-- **Languages:** Python,
-- **Practices:** Regression testing, risk-based testing, flaky test diagnosis, bug triage
-
-## Industries
-
-Banking and financial services
-
-## My Work
-
-The pinned repositories show how I structure frameworks, write tests, and handle reporting. Each README explains the approach, how to run it, and what it covers.
+<p align="center">
+  <img src="assets/header.svg" alt="SDET · API, Web and Mobile Automation" />
+</p>
 
 ---
 
-Interested in working together? Reach out at **precious.batta@outlook.com**
+```python
+class Engineer:
+    role      = "SDET"
+    domain    = "Finance"
+
+    automates = {
+        "api":    "requests",
+        "web":    "Selenium",
+        "mobile": "Appium",
+    }
+
+    framework = "pytest"
+    pipeline  = "Azure DevOps"
+    language  = "Python"
+    tooling   = ["Git"]
+
+    practices = [
+        "regression", "risk-based testing",
+        "flaky test diagnosis", "bug triage", "functional testing",
+    ]
+
+    def delivers(self):
+        return "fast, trustworthy feedback on every release"
+```
+
+I design frameworks that catch defects early and run consistently in CI. The repositories below show how I structure them, write tests, and handle reporting.
+
+### Selected work
+
+| Project | What it covers | Stack |
+| :-- | :-- | :-- |
+| [repo-name](https://github.com/your-username/repo-name) | One line on what it tests | Selenium · pytest |
+| [repo-name](https://github.com/your-username/repo-name) | One line on what it tests | REST Assured |
+| [repo-name](https://github.com/your-username/repo-name) | One line on what it tests | Appium |
+
+---
+
+<p align="center">
+  <a href="mailto:precious.batta@outlook.com">precious.batta@outlook.com</a>
+</p>

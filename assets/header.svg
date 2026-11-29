@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="40" viewBox="0 0 720 40" role="img" aria-label="SDET · API, Web and Mobile Automation">
+  <style>
+    text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+      font-size: 15px;
+      letter-spacing: 0.6px;
+      fill: #6b7280;
+      text-anchor: middle;
+      opacity: 0;
+    }
+    .a { animation: show 12s infinite; }
+    .b { animation: show 12s infinite 4s; }
+    .c { animation: show 12s infinite 8s; }
+    @keyframes show {
+      0%       { opacity: 0; transform: translateY(6px); }
+      6%, 28%  { opacity: 1; transform: translateY(0); }
+      34%, 100%{ opacity: 0; transform: translateY(-6px); }
+    }
+  </style>
+  <text x="360" y="25" class="a">SDET</text>
+  <text x="360" y="25" class="b">API · Web · Mobile Automation</text>
+  <text x="360" y="25" class="c">Reliable tests. Fast feedback.</text>
+</svg>
