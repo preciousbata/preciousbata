@@ -33,16 +33,8 @@ class Engineer:
 
 I design frameworks that catch defects early and run consistently in CI. The repositories below show how I structure them, write tests, and handle reporting.
 
-### Selected work
-
-| Project | What it covers | Stack |
-| :-- | :-- | :-- |
-| [repo-name](https://github.com/your-username/repo-name) | One line on what it tests | Selenium · pytest |
-| [repo-name](https://github.com/your-username/repo-name) | One line on what it tests | REST Assured |
-| [repo-name](https://github.com/your-username/repo-name) | One line on what it tests | Appium |
-
 ---
 
 <p align="center">
-  <a href="mailto:precious.batta@outlook.com">precious.batta@outlook.com</a>
+  <a href="mailto:precious.batta@outlook.com">Email</a>
 </p>
